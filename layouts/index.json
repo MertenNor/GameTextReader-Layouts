@@ -4,6 +4,20 @@
     {
       "versions": [
         {
+          "version": 7,
+          "file": "layouts/game/test03_v7.json",
+          "sha256": "bea1f0c6ae52ecbe4215fcb056870d29fe4f6e83959beecabcbc1f27aa254f59",
+          "added": "2026-12-05",
+          "size": 17290,
+          "maker": "MertenNor",
+          "merged_from": {
+            "name": "Test03",
+            "version": 2,
+            "maker": "MertenNor",
+            "file": "layouts/other/test03_v2.json"
+          }
+        },
+        {
           "version": 6,
           "file": "layouts/game/advanced_test_open_world_rpg_v6.json",
           "sha256": "bea1f0c6ae52ecbe4215fcb056870d29fe4f6e83959beecabcbc1f27aa254f59",
@@ -16,14 +30,16 @@
           "added": "2026-11-07"
         }
       ],
+      "size": 17290,
       "id": "advanced-test",
-      "name": "Advanced Test: Open-World RPG",
+      "name": "Test03",
       "game": "Sample Open-World RPG",
       "category": "Game",
       "maker": "MertenNor",
-      "version": 6,
+      "version": 7,
       "downloads": 0,
       "description": "Test layout (made up). A busy test layout with three tabs, ten boxes, combos, watched spots, translation, voices and Text Rules with patterns.",
+      "short_description": "",
       "screen": {
         "width": 3440,
         "height": 1440,
@@ -33,74 +49,80 @@
         {
           "name": "Speaker Name",
           "kind": "Read Area",
-          "hotkey": "numpad 6",
+          "hotkey": "num 6",
           "region": [
             800,
             1040,
             600,
             60
           ],
-          "page": 0
+          "page": 0,
+          "voice": "Kokoro: Heart"
         },
         {
           "name": "Dialogue",
           "kind": "Read Area",
-          "hotkey": "numpad 5",
+          "hotkey": "num 5",
           "region": [
             800,
             1100,
             1840,
             240
           ],
-          "page": 0
+          "page": 0,
+          "voice": "Piper: Amy"
         },
         {
           "name": "Choices",
           "kind": "Read Area",
-          "hotkey": "numpad 7",
+          "hotkey": "num 7",
           "region": [
             1400,
             380,
             640,
             420
           ],
-          "page": 0
+          "page": 0,
+          "voice": "Piper: Amy"
         },
         {
           "name": "Quest Title",
           "kind": "Read Area",
-          "hotkey": "numpad 1",
+          "hotkey": "num 1",
           "region": [
             120,
             160,
             900,
             120
           ],
-          "page": 1
+          "page": 1,
+          "voice": "Piper: Amy"
         },
         {
           "name": "Quest Text",
           "kind": "Read Area",
-          "hotkey": "numpad 2",
+          "hotkey": "num 2",
           "region": [
             120,
             300,
             1100,
             700
           ],
-          "page": 1
+          "page": 1,
+          "voice": "Piper: Amy"
         },
         {
           "name": "Quest Tracker",
           "kind": "Read Area",
-          "hotkey": "numpad 3",
+          "hotkey": "num 3",
           "region": [
             2800,
             200,
             560,
             400
           ],
-          "page": 1
+          "page": 1,
+          "voice": "Piper: Amy"
         },
         {
           "name": "Item Name",
@@ -112,7 +134,8 @@
             700,
             80
           ],
-          "page": 2
+          "page": 2,
+          "voice": "Kokoro: Heart"
         },
         {
           "name": "Item Text",
@@ -124,7 +147,8 @@
             1000,
             600
           ],
-          "page": 2
+          "page": 2,
+          "voice": "Kokoro: Heart"
         },
         {
           "name": "Prices",
@@ -136,7 +160,8 @@
             500,
             600
           ],
-          "page": 2
+          "page": 2,
+          "voice": "Kokoro: Heart"
         },
         {
           "name": "Health and Gold",
@@ -148,21 +173,24 @@
             600,
             120
           ],
-          "page": 2
+          "page": 2,
+          "voice": "Piper: Amy"
         },
         {
           "name": "Quick Read Area 1",
           "kind": "Quick Read Area",
-          "hotkey": "numpad 0",
+          "hotkey": "num 0",
           "region": null,
-          "page": 0
+          "page": 0,
+          "voice": "Piper: Amy"
         },
         {
           "name": "Clipboard",
           "kind": "Clipboard",
-          "hotkey": "numpad 4",
+          "hotkey": "num 4",
           "region": null,
-          "page": 0
+          "page": 0,
+          "voice": null
         }
       ],
       "pages": [
@@ -202,8 +230,14 @@
         "Item Opened",
         "Low Health"
       ],
+      "detection_thumbs": [
+        "",
+        "",
+        "",
+        ""
+      ],
       "automations": [
-        "Combo: Read the Quest (hotkey numpad 9)",
+        "Combo: Read the Quest (hotkey num 9)",
         "Combo: Read an Item (hotkey f9)",
         "Detection Area: Dialogue Shows",
         "Detection Area: New Quest",
@@ -233,7 +267,7 @@
       ],
       "text_rules": [
         "Text Replacement: 15 rules",
-        "Text Filters: Fix OCR mix-ups, Skip chat names, Skip text already read, Skip gibberish, Read units in full, 7 ignored words"
+        "Text Filters: Skip chat names, Skip text already read, Skip gibberish, Read units in full, 7 ignored words"
       ],
       "text_rules_detail": {
         "replacements": [
@@ -332,9 +366,9 @@
         "Translate",
         "Text Replacement"
       ],
-      "file": "layouts/game/advanced_test_open_world_rpg_v6.json",
+      "file": "layouts/game/test03_v7.json",
       "sha256": "bea1f0c6ae52ecbe4215fcb056870d29fe4f6e83959beecabcbc1f27aa254f59",
-      "added": "2026-11-07"
+      "added": "2026-12-05"
     },
     {
       "versions": [
@@ -692,7 +726,8 @@
       ],
       "file": "layouts/other/test03_v2.json",
       "sha256": "bea1f0c6ae52ecbe4215fcb056870d29fe4f6e83959beecabcbc1f27aa254f59",
-      "added": "2026-12-04"
+      "added": "2026-12-04",
+      "hidden": true
     }
   ]
 }
