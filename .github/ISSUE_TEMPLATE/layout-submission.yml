@@ -39,5 +39,6 @@ body:
     attributes:
       label: Layout file
       description: Drag the layout file (the .txt that Submit a Layout made) into this box.
+      placeholder: Drag your layout file here
     validations:
       required: true
