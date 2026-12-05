@@ -4,39 +4,19 @@
     {
       "versions": [
         {
-          "version": 7,
-          "file": "layouts/game/test03_v7.json",
-          "sha256": "bea1f0c6ae52ecbe4215fcb056870d29fe4f6e83959beecabcbc1f27aa254f59",
-          "added": "2026-12-05",
-          "size": 17290,
-          "maker": "MertenNor",
-          "merged_from": {
-            "name": "Test03",
-            "version": 2,
-            "maker": "MertenNor",
-            "file": "layouts/other/test03_v2.json"
-          }
-        },
-        {
-          "version": 6,
-          "file": "layouts/game/advanced_test_open_world_rpg_v6.json",
-          "sha256": "bea1f0c6ae52ecbe4215fcb056870d29fe4f6e83959beecabcbc1f27aa254f59",
-          "added": "2026-11-08"
-        },
-        {
           "version": 5,
           "file": "layouts/game/advanced_test.json",
           "sha256": "fdf32cdfd11f5e479ca6950717cca58c06b008d08c774f23bdfaf4215023a610",
           "added": "2026-11-07"
         }
       ],
-      "size": 17290,
+      "size": 18302,
       "id": "advanced-test",
       "name": "Test03",
       "game": "Sample Open-World RPG",
       "category": "Game",
       "maker": "MertenNor",
-      "version": 7,
+      "version": 5,
       "downloads": 0,
       "description": "Test layout (made up). A busy test layout with three tabs, ten boxes, combos, watched spots, translation, voices and Text Rules with patterns.",
       "short_description": "",
@@ -239,10 +219,12 @@
       "automations": [
         "Combo: Read the Quest (hotkey num 9)",
         "Combo: Read an Item (hotkey f9)",
+        "Combo: Read the Status (hotkey f10)",
         "Detection Area: Dialogue Shows",
         "Detection Area: New Quest",
         "Detection Area: Item Opened",
-        "Detection Area: Low Health"
+        "Detection Area: Low Health",
+        "Starts monitoring with openworld.exe"
       ],
       "translations": [
         "Dialogue: from Japanese to English"
@@ -361,13 +343,14 @@
         "10 Read Areas",
         "1 Quick Read Area",
         "Clipboard",
-        "2 Combos",
+        "3 Combos",
         "4 Detection Areas",
+        "Auto Monitoring",
         "Translate",
         "Text Replacement"
       ],
-      "file": "layouts/game/test03_v7.json",
-      "sha256": "bea1f0c6ae52ecbe4215fcb056870d29fe4f6e83959beecabcbc1f27aa254f59",
+      "file": "layouts/game/advanced_test.json",
+      "sha256": "fdf32cdfd11f5e479ca6950717cca58c06b008d08c774f23bdfaf4215023a610",
       "added": "2026-12-05"
     },
     {
