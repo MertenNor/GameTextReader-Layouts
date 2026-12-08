@@ -351,7 +351,8 @@
       ],
       "file": "layouts/game/advanced_test.json",
       "sha256": "fdf32cdfd11f5e479ca6950717cca58c06b008d08c774f23bdfaf4215023a610",
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "hidden": true
     },
     {
       "versions": [
