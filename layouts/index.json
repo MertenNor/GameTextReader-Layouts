@@ -6,14 +6,16 @@
         {
           "version": 5,
           "file": "layouts/game/advanced_test.json",
-          "sha256": "fdf32cdfd11f5e479ca6950717cca58c06b008d08c774f23bdfaf4215023a610",
-          "added": "2026-11-07"
+          "sha256": "756ef218fdf430698f55200a64bdc9c0b9e44333731e6311896e58e6963f130a",
+          "added": "2026-12-11",
+          "size": 17587,
+          "maker": "MertenNor"
         }
       ],
-      "size": 18302,
+      "size": 17587,
       "id": "advanced-test",
       "name": "Test03",
-      "game": "Sample Open-World RPG",
+      "game": "Test03",
       "category": "Game",
       "maker": "MertenNor",
       "version": 5,
@@ -350,7 +352,7 @@
         "Text Replacement"
       ],
       "file": "layouts/game/advanced_test.json",
-      "sha256": "fdf32cdfd11f5e479ca6950717cca58c06b008d08c774f23bdfaf4215023a610",
+      "sha256": "756ef218fdf430698f55200a64bdc9c0b9e44333731e6311896e58e6963f130a",
       "added": "2026-12-05"
     },
     {
