@@ -362,7 +362,8 @@
           "reason": "this is just a test!! :)",
           "critical": false
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "versions": [
