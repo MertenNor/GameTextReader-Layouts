@@ -605,6 +605,141 @@
           "f": "F"
         }
       }
+    },
+    {
+      "versions": [
+        {
+          "version": 1,
+          "file": "layouts/game/the_last_of_as_2_converted.json",
+          "sha256": "42128c7783e6a9e1fbd6c479261870d9842810fe9332bf2a94630b652c651a53",
+          "added": "2026-12-20",
+          "size": 7268,
+          "maker": "bopsop"
+        }
+      ],
+      "size": 7268,
+      "issue": 4,
+      "id": "bopsop-the_last_of_as_2_converted",
+      "name": "the last of as 2 (converted)",
+      "game": "the last of as 2 (converted)",
+      "category": "Game",
+      "maker": "bopsop",
+      "version": 1,
+      "downloads": 0,
+      "description": "test",
+      "short_description": "the last of as 2",
+      "screen": {
+        "width": 2560,
+        "height": 1440
+      },
+      "areas": [
+        {
+          "name": "Auto Read",
+          "kind": "Quick Read Area",
+          "hotkey": "num_5",
+          "region": null,
+          "page": 0,
+          "voice": "Microsoft Zira Desktop - English (United States)"
+        },
+        {
+          "name": "1",
+          "kind": "Read Area",
+          "hotkey": "num_9",
+          "region": [
+            1823,
+            461,
+            521,
+            497
+          ],
+          "page": 0,
+          "voice": "Microsoft Zira Desktop - English (United States)"
+        },
+        {
+          "name": "2",
+          "kind": "Read Area",
+          "hotkey": "right",
+          "region": [
+            1616,
+            218,
+            497,
+            53
+          ],
+          "page": 0,
+          "voice": "Microsoft Zira Desktop - English (United States)"
+        },
+        {
+          "name": "3",
+          "kind": "Read Area",
+          "hotkey": "down",
+          "region": [
+            691,
+            191,
+            1162,
+            1224
+          ],
+          "page": 0,
+          "voice": "Microsoft Zira Desktop - English (United States)"
+        },
+        {
+          "name": "L",
+          "kind": "Read Area",
+          "hotkey": "[",
+          "region": [
+            328,
+            225,
+            960,
+            1175
+          ],
+          "page": 0,
+          "voice": "Microsoft Zira Desktop - English (United States)"
+        },
+        {
+          "name": "R",
+          "kind": "Read Area",
+          "hotkey": "]",
+          "region": [
+            1313,
+            226,
+            945,
+            1176
+          ],
+          "page": 0,
+          "voice": "Microsoft Zira Desktop - English (United States)"
+        }
+      ],
+      "pages": [
+        "Tab 1"
+      ],
+      "detections": [],
+      "detection_names": [],
+      "detection_thumbs": [],
+      "automations": [],
+      "translations": [],
+      "addons": [],
+      "text_rules": [
+        "Text Filters: Skip gibberish"
+      ],
+      "text_rules_detail": {
+        "replacements": [],
+        "ignored_words": [],
+        "filters": [
+          "Fix OCR mix-ups",
+          "Skip gibberish"
+        ]
+      },
+      "text_rules_note": "",
+      "automations_note": "",
+      "uses": [
+        "Voice: Microsoft Zira Desktop - English (United States)"
+      ],
+      "tags": [
+        "5 Read Areas",
+        "1 Quick Read Area"
+      ],
+      "file": "layouts/game/the_last_of_as_2_converted.json",
+      "sha256": "42128c7783e6a9e1fbd6c479261870d9842810fe9332bf2a94630b652c651a53",
+      "added": "2026-12-20",
+      "hotkey_names": "shared"
     }
   ]
 }
